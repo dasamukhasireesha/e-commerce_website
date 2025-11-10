@@ -78,5 +78,4 @@ To get started with eMart, follow the steps below:
 
 eMart is licensed under the [MIT License](LICENSE)
 # e-commerce_webiste
-# e-commerce_website
-# e-commerce_website
+
